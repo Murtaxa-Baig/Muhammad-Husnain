@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import Link from "next/link";
 import React, { useState } from "react";
 
@@ -12,26 +12,32 @@ const Navbarthree = () => {
         <div className="flex justify-between items-center">
           {/* Navbar Links (Desktop & Tablet) */}
           <div className="hidden lg:flex items-center w-[40%] justify-between">
-          <Link href="/">
-          <div className="hover:border cursor-pointer hover:border-white px-4 py-2 rounded-lg hover:bg-white  text-white hover:text-black">
-          <h2 className="">Home</h2>
-            </div>
-          </Link>
-          <Link href="/Portfolio">
-          <div className="hover:border cursor-pointer hover:border-white px-4 py-2 rounded-lg hover:bg-white  text-white hover:text-black">
-              <h2 className="">Portfolio</h2>
-            </div>
-          </Link>
-          <Link href="/Contact">
-          <div className="border border-white px-4 py-2 rounded-lg bg-white text-black">
-          <h2 className="">Contact</h2>
-            </div>
-          </Link>
+            <Link href="/">
+              <div className="hover:border cursor-pointer hover:border-white px-4 py-2 rounded-lg hover:bg-white  text-white hover:text-black">
+                <h2 className="">Home</h2>
+              </div>
+            </Link>
+            <Link href="/Portfolio">
+              <div className="hover:border cursor-pointer hover:border-white px-4 py-2 rounded-lg hover:bg-white  text-white hover:text-black">
+                <h2 className="">Portfolio</h2>
+              </div>
+            </Link>
+            <Link href="/Contact">
+              <div className="border border-white px-4 py-2 rounded-lg bg-white text-black">
+                <h2 className="">Contact</h2>
+              </div>
+            </Link>
           </div>
 
           {/* Download Button (Always Visible) */}
           <button className="bg-[#B8FF32] text-black px-4 py-2 font-semibold rounded hover:bg-[#b7ff32e0]">
-            Download Resume
+            <a
+              className="text-black no-underline"
+              href="/portfolio.pdf"
+              download="Muhammad_Husnain_Resume.pdf"
+            >
+              Download Resume
+            </a>
           </button>
 
           {/* Hamburger Menu (Mobile Only) */}
@@ -67,17 +73,17 @@ const Navbarthree = () => {
 
         {/* Mobile Menu */}
         {isOpen && (
-         <div className="lg:hidden mt-4 space-y-2">
-         <div className="hover:border cursor-pointer hover:border-white px-4 py-2 rounded-lg hover:bg-white  text-white hover:text-black">
-         <h2 className="">Home</h2>
-         </div>
-         <div className="hover:border cursor-pointer hover:border-white px-4 py-2 rounded-lg hover:bg-white  text-white hover:text-black">
-           <h2 className="">Portfolio</h2>
-         </div>
-         <div className="border border-white px-4 py-2 rounded-lg bg-white text-black">
-           <h2 className="">Contact</h2>
-         </div>
-       </div>
+          <div className="lg:hidden mt-4 space-y-2">
+            <div className="hover:border cursor-pointer hover:border-white px-4 py-2 rounded-lg hover:bg-white  text-white hover:text-black">
+              <h2 className="">Home</h2>
+            </div>
+            <div className="hover:border cursor-pointer hover:border-white px-4 py-2 rounded-lg hover:bg-white  text-white hover:text-black">
+              <h2 className="">Portfolio</h2>
+            </div>
+            <div className="border border-white px-4 py-2 rounded-lg bg-white text-black">
+              <h2 className="">Contact</h2>
+            </div>
+          </div>
         )}
       </nav>
     </>

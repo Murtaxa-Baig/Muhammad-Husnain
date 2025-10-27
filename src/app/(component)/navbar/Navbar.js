@@ -47,10 +47,16 @@ const Navbar = () => {
 
           {/* Download Button (Always Visible) */}
           <button
-            onClick={handleDownload}
+            // onClick={handleDownload}
             className="bg-[#B8FF32] text-black px-4 py-2 font-semibold rounded hover:bg-[#b7ff32e0]"
           >
-            Download Resume
+            <a
+              className="text-black no-underline"
+              href="/portfolio.pdf"
+              download="Muhammad_Husnain_Resume.pdf"
+            >
+              Download Resume
+            </a>
           </button>
 
           {/* Hamburger Menu (Mobile Only) */}
